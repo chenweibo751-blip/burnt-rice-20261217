@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Three steps that save the pale rice and leave the scorch behind."""
+"""Three steps that save the pale rice and leave the scorch behind.
+
+Revision: each step keeps one verb so it reads as a rescue, not a lecture.
+"""
 
 import os
 from pathlib import Path
